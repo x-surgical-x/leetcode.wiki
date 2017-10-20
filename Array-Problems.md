@@ -1,0 +1,2 @@
+1. Given an array of strings(with only lowercase letters), return the maximum value of product of length of two strings which don't have any letter in common. [leetcode](https://leetcode.com/problems/maximum-product-of-word-lengths/description/)  
+**Description:** This will be solved in **O(n^2)** only. But the trick is to map each string to 26 bit binary number. Then AND two binary numbers to find if they contain a common character or not.
